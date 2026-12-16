@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-16",
+  "catalogs": {
+    "billboard": {
+      "count": 6886,
+      "global": "ZM_BILLBOARD",
+      "photos": 6886
+    },
+    "supersite": {
+      "count": 613,
+      "global": "ZM_SUPERSITE",
+      "photos": 613
+    },
+    "cityboard": {
+      "count": 623,
+      "global": "ZM_CITYBOARD",
+      "photos": 623
+    },
+    "stop": {
+      "count": 842,
+      "global": "ZM_STOP",
+      "photos": 842
+    },
+    "cityformat": {
+      "count": 250,
+      "global": "ZM_CITYFORMAT",
+      "photos": 250
+    },
+    "wb": {
+      "count": 15603,
+      "global": "ZM_WB",
+      "photos": 15603
+    }
+  }
+}
